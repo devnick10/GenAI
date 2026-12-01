@@ -1,0 +1,16 @@
+{
+  "name": "prompting",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.66.0"
+  }
+}
